@@ -725,7 +725,7 @@ STRINGS["en"].update({
     "replay_hello": "[REPLAY] Playing back {n} messages from {path}",
 })
 
-set_lang(os.environ.get("BOMBERCAT_LANG", "es"))
+set_lang(os.environ.get("BOMBERCAT_LANG", "en"))
 
 for _bit, _val in list(AIP_FLAGS["es"].items()):
     AIP_FLAGS["es"][_bit] = _val[0]
