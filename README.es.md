@@ -74,6 +74,13 @@ reinicia **ambas** placas.
 | `--no-raw` | oculta el hex crudo |
 | `--replay FILE --replay-delay S` | ensaya una captura sin hardware |
 
+## DEMO:
+
+<img width="937" height="899" alt="2026-12-26 12) jpeg" src="https://github.com/user-attachments/assets/d58fa5c7-8062-45d1-a394-d34ad1a87238" />
+<img width="931" height="939" alt="2026-12-26 12_" src="https://github.com/user-attachments/assets/55ca9e9e-3910-4cd0-b975-b1ac0d90a3f7" />
+<img width="885" height="574" alt="2026-1 jpeg" src="https://github.com/user-attachments/assets/812a8358-f853-4535-a88c-18c8e84b5636" />
+
+
 ## Estructura del repo
 
 ```
