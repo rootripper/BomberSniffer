@@ -98,4 +98,4 @@ docs/WRITEUP.md                       full step-by-step reproduction guide (ES)
 ## Credits & legal
 
 - Relay firmware and hardware: [Electronic Cats](https://electroniccats.com/) — original examples and coordinator this work builds on.
-- This tool: MIT-style research code on top; see `LICENSE`.
+- https://medium.com/@rootripper/a-practical-guide-with-bombercat-nfc-relay-traffic-analysis-3e916eae3c8e
