@@ -345,7 +345,7 @@ def main():
         description="Sniffer/puente EMV en tiempo real para BomberCat (cliente/host relay)",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__)
-    ap.add_argument("--lang", choices=["es", "en"], default=os.environ.get("BOMBERCAT_LANG", "es"),
+    ap.add_argument("--lang", choices=["es", "en"], default=os.environ.get("BOMBERCAT_LANG", "en"),
                     help="idioma de la salida / UI language (default: es)")
     ap.add_argument("--broker", default="localhost", help="broker MQTT (default: localhost)")
     ap.add_argument("--port", type=int, default=1883, help="puerto MQTT (default: 1883)")
