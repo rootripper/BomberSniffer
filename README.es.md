@@ -95,4 +95,4 @@ docs/WRITEUP.md                       guía de reproducción paso a paso (ES)
 ## Créditos y legal
 
 - Firmware de relay y hardware: [Electronic Cats](https://electroniccats.com/) / [github.com/ElectronicCats/BomberCat](https://github.com/ElectronicCats/BomberCat)  sobre cuyo trabajo se construye esta herramienta.
-- Licencia: ver `LICENSE`.
+- https://medium.com/@rootripper/a-practical-guide-with-bombercat-nfc-relay-traffic-analysis-3e916eae3c8e
